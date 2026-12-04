@@ -1,34 +1,22 @@
-# A Fairytale for Pari
+# A Fairytale for Pari — Interactive Vercel Site
 
-A self-contained, mobile-first romantic apology and memory website. Built with plain HTML, CSS and JavaScript; no build step is required.
-
-## Preview locally
-
-Open `index.html` in a browser, or run a simple static server from this folder:
-
-```bash
-python3 -m http.server 8080
-```
-
-Then visit `http://localhost:8080`.
+A mobile-first static website made from your supplied photographs. It includes a CSS 3D-inspired castle with opening gates, touch-reactive hearts/bows/flowers on every chapter, a chronological photo journey, tappable promises, a fairytale prince-and-princess reveal that opens the real kissing photograph, and a final letter.
 
 ## Deploy to Vercel
+1. Extract this ZIP.
+2. Upload the folder contents to a GitHub repository (keep `index.html`, `styles.css`, `script.js`, `vercel.json`, and `assets/` together).
+3. In Vercel, choose **Add New → Project**, import that repository, and use the default static deployment settings. No build command is required.
+4. Deploy. All personal photos are local in `assets/`; no image hosting links are needed.
 
-1. Create a new Git repository and upload the contents of this folder (keep `index.html`, `styles.css`, `script.js`, and `assets/` together).
-2. In Vercel, choose **Add New → Project** and import the repository.
-3. Use **Other** as the framework preset. Leave build command and output directory empty/default; this is a static site.
-4. Deploy. Vercel will serve `index.html` from the project root.
+## Local preview
+Open `index.html` in a modern browser, or run `python3 -m http.server 8000` from the project folder and visit `http://localhost:8000`.
 
-You can also use Vercel's CLI from this folder with `vercel`.
+## Interactions
+- Tap the castle itself or the start link to enter the story.
+- Use Next/Previous arrows or swipe through the memories in order; tap a photograph to enlarge it.
+- Tap promise cards to turn them over.
+- Tap the prince-and-princess illustration to reveal the real kissing photograph.
+- Tap the wax seal to open the final letter.
+- Tap floating hearts, bows and flowers on each chapter to make two more appear.
 
-## Personalization
-
-- Photos are stored in `assets/` as WebP files. Replace them only if you also keep the filenames referenced in `index.html`.
-- The illustrated prince-and-princess scene is a separate storybook artwork; the real photos are kept as supplied and are not face-edited.
-- Edit the words in `index.html` to personalize any line further.
-
-## Notes
-
-- The website is intentionally silent by default; there is no autoplay audio.
-- The scroll reveal, progress indicator, lightbox, promise cards, envelope and star field run locally in the browser.
-- Google Fonts are loaded from Google Fonts when online; system serif/sans-serif fallbacks are included.
+The castle, transitions, page turns, and floating decorations use CSS 3D transforms and browser animation. The prince-and-princess scene is a separate illustration. Your real photographs are displayed as supplied, without face reconstruction or AI alteration.
