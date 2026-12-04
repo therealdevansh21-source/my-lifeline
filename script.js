@@ -92,10 +92,16 @@
   });
   $('#toFinal')?.addEventListener('click',()=>go('ending'));
 
-  // Final wax-seal envelope.
+  // Final wax-seal envelope. When opened, the letter becomes normal-flow content
+  // (not a fixed-height scrolling panel), so the entire message and next photo can
+  // be reached with the phone's regular page scroll.
   $('#openLetter')?.addEventListener('click', () => {
-    $('#finalEnvelope')?.classList.add('open');
-    $('#envelopeHint').textContent = 'A little letter, with all my heart ♡';
+    const envelope = $('#finalEnvelope');
+    envelope?.classList.add('open');
+    const seal = $('#openLetter');
+    if (seal) seal.setAttribute('aria-expanded', 'true');
+    const hint = $('#envelopeHint');
+    if (hint) hint.textContent = 'Take your time, my princess ♡';
     burstDecorations($('#ending'), 10);
   });
 
