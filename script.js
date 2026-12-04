@@ -73,15 +73,22 @@
     const hint = $('small', card); if(hint) hint.textContent = open ? 'A PROMISE I WANT TO KEEP' : 'TOUCH TO REVEAL';
   }));
 
-  // Prince + princess reveal the real kissing photograph.
-  $('#revealKiss')?.addEventListener('click', () => {
+  // Either fairytale couple illustration can reveal the real kissing photograph.
+  function revealOurKiss(){
     const reveal = $('#kissReveal');
+    if(!reveal) return;
     reveal.classList.add('show'); reveal.setAttribute('aria-hidden','false');
-    $('#revealKiss').classList.add('revealed');
-    $('#revealKiss .storybook-cta').textContent = 'A fairytale was lovely. This moment is ours. ♡';
-    const next = $('#toFinal'); next.hidden = false;
+    $('#revealKiss')?.classList.add('revealed');
+    const cta = $('#revealKiss .storybook-cta');
+    if(cta) cta.textContent = 'A fairytale was lovely. This moment is ours. ♡';
+    const next = $('#toFinal'); if(next) next.hidden = false;
     setTimeout(() => reveal.scrollIntoView({behavior:'smooth', block:'center'}), 240);
     burstDecorations($('#finalReveal'), 12);
+  }
+  $('#revealKiss')?.addEventListener('click', revealOurKiss);
+  $('#futureCoupleReveal')?.addEventListener('click', () => {
+    go('finalReveal');
+    setTimeout(revealOurKiss, 850);
   });
   $('#toFinal')?.addEventListener('click',()=>go('ending'));
 
