@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17142b"><meta name="description" content="A little fairytale made with love for Pari.">
+<title>A Fairytale for Pari</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="top-progress"><span id="progress"></span></div>
+<div class="sound-note" aria-hidden="true">A little world made for you ✦</div>
+<canvas id="stars" aria-hidden="true"></canvas>
+<main>
+  <section class="hero scene" id="begin">
+    <div class="hero-moon"></div><div class="hero-haze haze-one"></div><div class="hero-haze haze-two"></div>
+    <div class="castle castle-back"><i></i><i></i><i></i><b></b></div>
+    <div class="castle castle-front"><i></i><i></i><i></i><b></b></div>
+    <div class="hero-arch"></div>
+    <div class="hero-copy reveal">
+      <p class="eyebrow">A little kingdom · made with love</p>
+      <h1>For my<br><em>Pari.</em></h1>
+      <p class="hero-sub">A few pages from my heart,<br>for the girl who means the world to me.</p>
+      <button class="main-button" id="openStory"><span>Enter our little fairytale</span><b>↗</b></button>
+      <p class="tiny-note">Best experienced slowly · one scroll at a time</p>
+    </div>
+    <div class="hero-bottom"><span>SCROLL TO BEGIN</span><div class="scroll-line"></div><span>01 / 08</span></div>
+    <div class="floating-petal p1"></div><div class="floating-petal p2"></div><div class="floating-petal p3"></div>
+  </section>
+
+  <section class="chapter apology scene" id="apology">
+    <div class="chapter-number">CHAPTER I <span>·</span> A NOTE FROM MY HEART</div>
+    <div class="apology-layout">
+      <div class="letter-card reveal tilt-card">
+        <div class="wax-seal">P</div>
+        <p class="eyebrow ink">My dearest Pari,</p>
+        <h2>First, I owe you<br><em>a gentle apology.</em></h2>
+        <p>I'm sorry for the moments when my words arrive before my understanding, and for the times I let frustration speak louder than the care I feel for you.</p>
+        <p>You deserve patience, tenderness, and the room to be heard. I won't ask you to forget how something felt just because I've said sorry. I want to understand it, learn from it, and do better.</p>
+        <p>These pages aren't here to ask you to forgive me quickly. They're here to remind you that even when I get things wrong, <strong>you are never ordinary to me.</strong></p>
+        <div class="letter-sign">With all my heart <span>♡</span></div>
+      </div>
+      <div class="apology-side reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="glass-heart">♡</div>
+        <p class="side-quote">“I don't want to be right at the cost of being gentle. I want to keep learning how to love you well.”</p>
+        <span class="side-star">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter memories scene" id="memories">
+    <div class="chapter-number">CHAPTER II <span>·</span> OUR LITTLE UNIVERSE</div>
+    <div class="section-heading reveal"><p class="eyebrow">The moments I keep</p><h2>Somehow, the world<br><em>looks softer with you.</em></h2><p class="section-intro">Not every memory needs a grand occasion. Some of my favourites are simply the moments that have you in them.</p></div>
+    <div class="memory-grid">
+      <article class="memory-card large reveal tilt-card" data-photo="memory-formal"><div class="photo-wrap"><img src="assets/memory-formal.webp" alt="Devansh and Pari together in their blue traditional outfits" loading="lazy"></div><div class="memory-caption"><span>01 · A little royal moment</span><p>That day felt like a page from a fairytale we hadn't written yet.</p></div></article>
+      <article class="memory-card reveal tilt-card" data-photo="memory-mirror"><div class="photo-wrap"><img src="assets/memory-mirror.webp" alt="A close mirror selfie together" loading="lazy"></div><div class="memory-caption"><span>02 · Close enough</span><p>Some of my favourite places are simply wherever you're standing beside me.</p></div></article>
+      <article class="memory-card reveal tilt-card" data-photo="memory-playful"><div class="photo-wrap"><img src="assets/memory-playful.webp" alt="A playful mirror selfie together" loading="lazy"></div><div class="memory-caption"><span>03 · Our silly adventures</span><p>I hope we never outgrow the little things that make us laugh.</p></div></article>
+      <article class="memory-card reveal tilt-card" data-photo="memory-shopping"><div class="photo-wrap"><img src="assets/memory-shopping.webp" alt="A shopping day mirror selfie" loading="lazy"></div><div class="memory-caption"><span>04 · Ordinary magic</span><p>A little wandering, a little mischief, and my favourite company.</p></div></article>
+      <article class="memory-card wide reveal tilt-card" data-photo="memory-kiss"><div class="photo-wrap"><img src="assets/memory-kiss.webp" alt="A tender kiss" loading="lazy"></div><div class="memory-caption"><span>05 · A moment to keep</span><p>And for a moment, the rest of the world could wait.</p></div></article>
+      <article class="memory-card reveal tilt-card" data-photo="pari-rose"><div class="photo-wrap"><img src="assets/pari-rose.webp" alt="Pari with a yellow rose in her hair" loading="lazy"></div><div class="memory-caption"><span>06 · My favourite sunshine</span><p>There are a thousand pretty things in the world. Your smile is still my favourite.</p></div></article>
+      <article class="memory-card reveal tilt-card" data-photo="pari-creative"><div class="photo-wrap"><img src="assets/pari-creative.webp" alt="Pari absorbed in a creative activity" loading="lazy"></div><div class="memory-caption"><span>07 · The person you are</span><p>I adore your curious mind, your little worlds, and all the things that make you you.</p></div></article>
+      <article class="memory-card reveal tilt-card" data-photo="memory-gymfull"><div class="photo-wrap"><img src="assets/memory-gymfull.webp" alt="A gym mirror memory together" loading="lazy"></div><div class="memory-caption"><span>08 · From the beginning</span><p>Who knew an ordinary gym day could become part of my favourite story?</p></div></article>
+    </div>
+    <p class="gallery-hint reveal">Tap any photograph to see it a little closer ✦</p>
+  </section>
+
+  <section class="chapter adored scene" id="you">
+    <div class="chapter-number">CHAPTER III <span>·</span> THE GIRL I ADMIRE</div>
+    <div class="adored-layout">
+      <div class="adored-photo reveal"><img src="assets/pari-rose.webp" alt="Pari smiling with a flower in her hair" loading="lazy"><span class="photo-sparkle">✦</span></div>
+      <div class="adored-copy reveal"><p class="eyebrow">A few things I hope you never forget</p><h2>You are loved<br><em>in all your seasons.</em></h2><p>I love your determination, the way you get absorbed in things you care about, your laughter, your little expressions, and the person you're becoming.</p><p>You don't have to be cheerful every day. You don't have to have everything figured out. You can be tired, quiet, uncertain, or a little grumpy. You never have to earn tenderness by being perfect.</p><p class="highlight-line">I want you to feel loved as you are—not only on your brightest days.</p></div>
+    </div>
+  </section>
+
+  <section class="chapter promises scene" id="promises">
+    <div class="chapter-number">CHAPTER IV <span>·</span> LITTLE PROMISES</div>
+    <div class="section-heading reveal"><p class="eyebrow">Not grand declarations. Things I can practise.</p><h2>Let me keep<br><em>showing you.</em></h2><p class="section-intro">Tap each little star. These are reminders I want to carry into the ordinary days, too.</p></div>
+    <div class="promise-grid">
+      <button class="promise-card reveal" type="button"><span class="promise-icon">✧</span><span class="promise-title">I will pause.</span><span class="promise-detail">Before reacting, I'll try to understand what the moment needs.</span><span class="tap-note">TAP TO REVEAL</span></button>
+      <button class="promise-card reveal" type="button"><span class="promise-icon">✧</span><span class="promise-title">I will listen.</span><span class="promise-detail">Not just to prepare my reply, but to really hear you.</span><span class="tap-note">TAP TO REVEAL</span></button>
+      <button class="promise-card reveal" type="button"><span class="promise-icon">✧</span><span class="promise-title">I will make room.</span><span class="promise-detail">For your dreams, your friendships, your quiet, and your own space.</span><span class="tap-note">TAP TO REVEAL</span></button>
+      <button class="promise-card reveal" type="button"><span class="promise-icon">✧</span><span class="promise-title">I will be honest.</span><span class="promise-detail">I'll share what's on my mind without making you carry every fear.</span><span class="tap-note">TAP TO REVEAL</span></button>
+      <button class="promise-card reveal" type="button"><span class="promise-icon">✧</span><span class="promise-title">I will repair.</span><span class="promise-detail">When we stumble, I'll choose a kind conversation over keeping score.</span><span class="tap-note">TAP TO REVEAL</span></button>
+      <button class="promise-card reveal" type="button"><span class="promise-icon">✧</span><span class="promise-title">I will keep choosing us.</span><span class="promise-detail">Not only in the magical moments, but in the everyday ones.</span><span class="tap-note">TAP TO REVEAL</span></button>
+    </div>
+  </section>
+
+  <section class="chapter ballroom scene" id="tomorrows">
+    <div class="chapter-number">CHAPTER V <span>·</span> A THOUSAND TOMORROWS</div>
+    <div class="ballroom-stage reveal">
+      <div class="chandelier">✦</div><div class="ballroom-glow"></div>
+      <div class="dancing-silhouette"><span class="figure prince"></span><span class="figure princess"></span><span class="joined-hands">♡</span></div>
+      <div class="ballroom-copy"><p class="eyebrow">A future, not a perfect fairytale</p><h2>I want the<br><em>ordinary chapters, too.</em></h2><p>I don't dream of a life where we never stumble. I dream of a life where we learn to reach for each other's hand again.</p><p>Of sleepy conversations, silly arguments that end in laughter, cheering for each other's dreams, finding new places, familiar songs, and a thousand dances in between.</p><p class="highlight-line">I want the grand days. And I want the completely ordinary Tuesdays.</p></div>
+    </div>
+  </section>
+
+  <section class="chapter final-letter scene" id="letter">
+    <div class="chapter-number">THE LAST PAGE <span>·</span> BUT NOT THE LAST CHAPTER</div>
+    <div class="final-letter-wrap reveal">
+      <div class="final-envelope" id="finalEnvelope"><div class="envelope-back"></div><div class="envelope-paper"><p class="eyebrow ink">To my Pari,</p><p>I know I'm not perfect, my love. I will sometimes get things wrong, and I will keep learning from those moments. But I never want an imperfect moment to make you doubt the place you hold in my heart.</p><p>You are more than someone I love. You are the person I want beside me when dreams come true, the person I want to celebrate life's smallest victories with, and the person I want to come home to.</p><p>I don't want a thousand different fairytales. I want the one where I get to find you in every chapter—growing, laughing, learning, and choosing each other with care.</p><p>Whatever the next pages look like, I hope they hold more patience, more kindness, more adventures, and more of us.</p><p class="final-script">I love you, Pari.</p><p class="letter-sign">Your prince, always <span>♡</span></p></div><button class="seal-button" type="button" id="openEnvelope" aria-label="Open the final letter">P</button><div class="envelope-front"></div></div>
+      <p class="envelope-prompt" id="envelopePrompt">Tap the little seal to open your letter</p>
+    </div>
+  </section>
+
+  <section class="finale scene" id="forever">
+    <div class="finale-stars"></div><p class="eyebrow reveal">And if I could choose one more time...</p>
+    <h2 class="finale-title reveal">I'd still find<br><em>my way to you.</em></h2>
+    <div class="storybook-frame reveal tilt-card"><img src="assets/storybook-prince-princess.webp" alt="A storybook prince and princess holding hands beneath a glowing castle" loading="lazy"><span class="frame-corner top-left"></span><span class="frame-corner top-right"></span><span class="frame-corner bottom-left"></span><span class="frame-corner bottom-right"></span></div>
+    <p class="finale-caption reveal">A little fairytale version of us, holding on to the same little promise.</p>
+    <div class="real-photo reveal"><img src="assets/memory-formal.webp" alt="Devansh and Pari together in their real photograph" loading="lazy"><span>Our favourite story is the real one.</span></div>
+    <p class="closing-line reveal">You are my favourite person, my home in this vast world, and the one I want beside me through every chapter.</p>
+    <h2 class="final-signoff reveal">I love you, <em>Pari.</em></h2>
+    <p class="end-mark">♡ &nbsp; ALWAYS YOURS &nbsp; ♡</p>
+  </section>
+</main>
+<div class="photo-modal" id="photoModal" aria-hidden="true"><button class="modal-close" id="closeModal" aria-label="Close photo">×</button><img id="modalImage" src="" alt="Expanded memory"><p id="modalCaption"></p></div>
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body></html>
